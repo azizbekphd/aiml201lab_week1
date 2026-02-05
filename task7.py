@@ -17,5 +17,6 @@ for _, p in x_y:
     if p < last_height:
         positive_trend = False
         break
+    last_height = p
 if (positive_trend):
     print('Positive trend')

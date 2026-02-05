@@ -12,5 +12,6 @@ for _, p in mapped_prices:
     if p < last_price:
         positive_trend = False
         break
+    last_price = p
 if (positive_trend):
     print('Positive trend')
